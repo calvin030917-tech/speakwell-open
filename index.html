@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#f5f7f4">
+  <meta name="description" content="开源免登录的日常英语表达练习空间：多口音会议听力、自信开口、PREP 观点陈述、小组讨论句型库与 Presentation 模拟。">
+  <title>Speakwell · 英语表达练习室</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Noto+Sans+SC:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles/tokens.css">
+  <link rel="stylesheet" href="./styles/main.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">跳到主要内容</a>
+
+  <div class="app-shell">
+    <!-- Mobile Backdrop -->
+    <div id="nav-backdrop" class="nav-backdrop" hidden></div>
+
+    <!-- Studio Navigation Rail -->
+    <aside id="studio-rail" class="studio-rail" aria-label="主导航">
+      <div class="rail-header">
+        <a href="#home" class="brand-lockup" aria-label="Speakwell 首页">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+              <rect width="32" height="32" rx="8" fill="#12352C"/>
+              <path d="M9 16v-2m3.5 6V10m3.5 13V7m3.5 14V11m3.5 7v-4" stroke="#F1F6F3" stroke-width="2.2" stroke-linecap="round"/>
+              <circle cx="24.5" cy="9" r="2.2" fill="#D4872C"/>
+            </svg>
+          </span>
+          <span class="brand-copy">
+            <span class="brand-name" translate="no">Speakwell</span>
+            <span class="brand-sub">英语表达练习室</span>
+          </span>
+        </a>
+        <button id="close-nav-btn" type="button" class="icon-btn mobile-only" aria-label="关闭导航菜单">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <nav id="main-nav" class="rail-nav" aria-label="练习模块">
+        <a href="#home" class="nav-link" data-route="home">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 10.5 12 3l9 7.5"/>
+            <path d="M5 9.5V20h14V9.5"/>
+          </svg>
+          <span>练习总览</span>
+        </a>
+        <a href="#listening" class="nav-link" data-route="listening">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 14v-2a8 8 0 0 1 16 0v2"/>
+            <rect x="3" y="13" width="4" height="7" rx="2"/>
+            <rect x="17" y="13" width="4" height="7" rx="2"/>
+          </svg>
+          <span>听力训练</span>
+        </a>
+        <a href="#confidence" class="nav-link" data-route="confidence">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="9" y="3" width="6" height="11" rx="3"/>
+            <path d="M5 11a7 7 0 0 0 14 0"/>
+            <path d="M12 18v3m-3 0h6"/>
+          </svg>
+          <span>自信表达</span>
+        </a>
+        <a href="#clarity" class="nav-link" data-route="clarity">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h11M4 17h7"/>
+            <circle cx="18" cy="16" r="2.5"/>
+          </svg>
+          <span>清晰陈述观点</span>
+        </a>
+        <a href="#discussion" class="nav-link" data-route="discussion">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M16 18a4 4 0 0 0-8 0"/>
+            <circle cx="12" cy="10" r="3"/>
+            <path d="M21 19a3.5 3.5 0 0 0-4.5-3.3M3 19a3.5 3.5 0 0 1 4.5-3.3"/>
+          </svg>
+          <span>小组讨论</span>
+        </a>
+        <a href="#presentation" class="nav-link" data-route="presentation">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="12" rx="2"/>
+            <path d="M8 20h8M12 16v4M7.5 11l3-3 2.5 2.5 3.5-3.5"/>
+          </svg>
+          <span>Presentation 模拟</span>
+        </a>
+        <a href="#coach" class="nav-link" data-route="coach">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 20h9"/>
+            <path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/>
+          </svg>
+          <span>表达教练</span>
+        </a>
+        <a href="#records" class="nav-link" data-route="records">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 19h16"/>
+            <path d="M7 16v-5M12 16V7M17 16v-8"/>
+          </svg>
+          <span>进度与记录</span>
+        </a>
+      </nav>
+
+      <div class="rail-cue">
+        <p class="rail-cue-title">先开口，再慢慢打磨</p>
+        <p class="rail-cue-text">不确定从哪开始时，抽一个 3 分钟的小练习热身。</p>
+        <button id="random-drill-btn" type="button" class="btn btn-secondary btn-sm btn-block">
+          抽一个随机小练习
+        </button>
+      </div>
+
+      <div class="rail-footer">
+        <div class="storage-pill" id="storage-status">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>免登录，仅保存在本机浏览器</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Workspace Column -->
+    <div class="workspace-col">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="open-nav-btn" type="button" class="icon-btn mobile-only" aria-label="打开导航菜单" aria-expanded="false" aria-controls="studio-rail">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <path d="M4 7h16M4 12h16M4 17h16"/>
+            </svg>
+          </button>
+          <div class="topbar-meta">
+            <span id="topbar-view-name" class="topbar-view-name">练习总览</span>
+            <time id="topbar-date" class="topbar-date"></time>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <a href="#records/faq" class="topbar-text-link">开源与隐私说明</a>
+          <button id="open-record-modal-btn" type="button" class="btn btn-primary btn-sm">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <path d="M12 5v14M5 12h14"/>
+            </svg>
+            <span>记录练习</span>
+          </button>
+        </div>
+      </header>
+
+      <main id="main-content" class="main-content" tabindex="-1">
+        <!-- Route content rendered by scripts/app.js -->
+      </main>
+
+      <footer class="site-footer">
+        <p class="footer-line">
+          <span translate="no">Speakwell</span> 开源英语表达练习室，每一次开口都算数。
+        </p>
+        <p class="footer-note">所有练习记录与录音仅留在你的设备本地，不上传服务器，可随时导出备份。</p>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Live Announcement Region -->
+  <div id="toast-region" class="toast-region" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Drill Practice Dialog -->
+  <dialog id="drill-dialog" class="studio-dialog" aria-labelledby="drill-dialog-title">
+    <div class="dialog-inner">
+      <div class="dialog-header">
+        <div>
+          <span id="drill-dialog-badge" class="badge"></span>
+          <h2 id="drill-dialog-title" class="dialog-title"></h2>
+        </div>
+        <button type="button" class="icon-btn" data-close-dialog aria-label="关闭练习窗口">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+      <div id="drill-dialog-body" class="dialog-body"></div>
+      <div class="dialog-footer">
+        <button type="button" id="drill-send-coach-btn" class="btn btn-secondary">送入表达教练</button>
+        <button type="button" id="drill-complete-btn" class="btn btn-primary">完成并记录</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Record Practice Dialog -->
+  <dialog id="record-dialog" class="studio-dialog" aria-labelledby="record-dialog-title">
+    <div class="dialog-inner">
+      <div class="dialog-header">
+        <div>
+          <h2 id="record-dialog-title" class="dialog-title">记下这一次进步</h2>
+          <p class="dialog-subtitle">哪怕只开口说了两句，也值得留下一笔。</p>
+        </div>
+        <button type="button" class="icon-btn" data-close-dialog aria-label="关闭记录窗口">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <form id="record-form" class="studio-form" novalidate>
+        <div class="field">
+          <label for="rec-title" class="field-label">练习内容</label>
+          <input id="rec-title" name="title" type="text" class="input" autocomplete="off" placeholder="例如：听懂印度口音会议安排，跟读 2 遍…" required>
+          <p id="rec-title-error" class="field-error" role="alert" hidden></p>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="rec-cat" class="field-label">练习模块</label>
+            <select id="rec-cat" name="cat" class="select">
+              <option value="listening">听力训练</option>
+              <option value="confidence">自信表达</option>
+              <option value="clarity">清晰陈述观点</option>
+              <option value="discussion">小组讨论</option>
+              <option value="presentation">Presentation 模拟</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="rec-minutes" class="field-label">本次时长（分钟）</label>
+            <input id="rec-minutes" name="minutes" type="number" inputmode="numeric" min="1" max="180" value="5" class="input" autocomplete="off" required>
+            <p id="rec-minutes-error" class="field-error" role="alert" hidden></p>
+          </div>
+        </div>
+
+        <div class="field">
+          <div class="field-label-row">
+            <label for="rec-confidence" class="field-label">开口自信度</label>
+            <output id="rec-confidence-out" for="rec-confidence" class="range-output">3 / 5</output>
+          </div>
+          <input id="rec-confidence" name="confidence" type="range" min="1" max="5" step="1" value="3" class="range-input">
+          <div class="range-ticks" aria-hidden="true">
+            <span>还有点紧张</span>
+            <span>基本自然</span>
+            <span>很从容</span>
+          </div>
+        </div>
+
+        <fieldset class="fieldset">
+          <legend class="field-label">下次想多关注（可多选）</legend>
+          <div class="check-grid">
+            <label class="check-chip"><input type="checkbox" name="issues" value="听力理解"><span>听力理解</span></label>
+            <label class="check-chip"><input type="checkbox" name="issues" value="开口信心"><span>开口信心</span></label>
+            <label class="check-chip"><input type="checkbox" name="issues" value="表达结构"><span>表达结构</span></label>
+            <label class="check-chip"><input type="checkbox" name="issues" value="发音与节奏"><span>发音与节奏</span></label>
+            <label class="check-chip"><input type="checkbox" name="issues" value="词汇搭配"><span>词汇搭配</span></label>
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <label for="rec-notes" class="field-label">一句话复盘（选填）</label>
+          <textarea id="rec-notes" name="notes" rows="3" class="textarea" autocomplete="off" placeholder="例如：今天先说结论再给理由，明显顺畅很多…"></textarea>
+        </div>
+
+        <input type="hidden" id="rec-task-id" name="taskId" value="">
+
+        <div class="dialog-footer">
+          <button type="button" class="btn btn-secondary" data-close-dialog>取消</button>
+          <button type="submit" class="btn btn-primary">保存这条记录</button>
+        </div>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- Weekly Goal Dialog -->
+  <dialog id="goal-dialog" class="studio-dialog studio-dialog-sm" aria-labelledby="goal-dialog-title">
+    <div class="dialog-inner">
+      <div class="dialog-header">
+        <div>
+          <h2 id="goal-dialog-title" class="dialog-title">调整本周节奏</h2>
+          <p class="dialog-subtitle">选择每周轻松可达成的练习天数。</p>
+        </div>
+        <button type="button" class="icon-btn" data-close-dialog aria-label="关闭目标设置">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+      <form id="goal-form" class="studio-form">
+        <div class="field">
+          <label for="goal-days-select" class="field-label">每周目标练习天数</label>
+          <select id="goal-days-select" name="goal" class="select">
+            <option value="2">每周 2 天（温和起步）</option>
+            <option value="3">每周 3 天（隔天保持）</option>
+            <option value="4">每周 4 天（稳定推进）</option>
+            <option value="5">每周 5 天（工作日节奏）</option>
+            <option value="6">每周 6 天（进阶强化）</option>
+            <option value="7">每周 7 天（每日开口）</option>
+          </select>
+        </div>
+        <div class="dialog-footer">
+          <button type="button" class="btn btn-secondary" data-close-dialog>取消</button>
+          <button type="submit" class="btn btn-primary">更新目标</button>
+        </div>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- Confirm Delete Dialog -->
+  <dialog id="confirm-dialog" class="studio-dialog studio-dialog-sm" aria-labelledby="confirm-dialog-title">
+    <div class="dialog-inner">
+      <div class="dialog-header">
+        <h2 id="confirm-dialog-title" class="dialog-title">确认删除这条记录</h2>
+        <button type="button" class="icon-btn" data-close-dialog aria-label="关闭确认窗口">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+      <p id="confirm-dialog-desc" class="dialog-body-text">删除后无法恢复。如果你希望保留历史数据，可以先在记录页导出 JSON 备份。</p>
+      <div class="dialog-footer">
+        <button type="button" class="btn btn-secondary" data-close-dialog>保留记录</button>
+        <button type="button" id="confirm-dialog-ok" class="btn btn-danger">确认删除</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Clipboard Fallback Dialog -->
+  <dialog id="copy-dialog" class="studio-dialog studio-dialog-sm" aria-labelledby="copy-dialog-title">
+    <div class="dialog-inner">
+      <div class="dialog-header">
+        <h2 id="copy-dialog-title" class="dialog-title">手动复制文本</h2>
+        <button type="button" class="icon-btn" data-close-dialog aria-label="关闭复制窗口">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+      <div class="field">
+        <label for="copy-fallback-text" class="field-label">浏览器限制了自动剪贴板，请按 Ctrl/Cmd&nbsp;+&nbsp;C 复制：</label>
+        <textarea id="copy-fallback-text" name="copyFallback" rows="4" class="textarea" spellcheck="false" readonly></textarea>
+      </div>
+      <div class="dialog-footer">
+        <button type="button" class="btn btn-primary" data-close-dialog>完成</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script type="module" src="./scripts/app.js"></script>
+</body>
+</html>
